@@ -1,5 +1,8 @@
 [mgr]
-show_hidden = true
+sort_by = "natural"
+sort_dir_first = true
+sort_sensitive = false
+show_hidden = false
 
 [opener]
 edit = [
